@@ -1,4 +1,4 @@
-Welcome to the how to make IconWin
+Welcome to the how to make mod fnf
 
 This is FNF mod for beginner
 
